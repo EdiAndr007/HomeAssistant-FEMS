@@ -1,0 +1,19 @@
+# Home Assistant
+.storage/
+*.db
+*.db-shm
+*.db-wal
+
+# Backups
+backups/*.tar
+
+# Secrets
+secrets.yaml
+
+# Editor
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
